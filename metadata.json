@@ -1,0 +1,6 @@
+{
+  "name": "Crypto Dashboard",
+  "description": "Modern high-fidelity cryptocurrency trading terminal with TradingView charts, simulated order execution, fundamentals, and Gemini AI sentiment chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
